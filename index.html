@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CIN and LLPIN Checker</title>
+<meta name="description" content="Paste CINs and LLPINs to check their format and see what each one means.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>CIN and LLPIN Checker</h1>
+  <p class="lead">Paste company or LLP numbers, one per line, to see what each one means.</p>
+
+  <section class="card">
+    <label for="input">Your numbers</label>
+    <textarea id="input" rows="7" spellcheck="false" autocapitalize="characters"
+      placeholder="Paste your numbers here, one per line"></textarea>
+    <p id="message" class="message" role="status"></p>
+    <div class="actions">
+      <button id="checkBtn" class="primary">Check numbers</button>
+      <button id="exampleBtn">Try an example</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+  </section>
+
+  <section id="results" hidden>
+    <div id="summary" class="summary" aria-live="polite"></div>
+    <label class="filter"><input type="checkbox" id="errorsOnly"> Show errors only</label>
+    <div class="head" aria-hidden="true">
+      <span>Line</span><span>Number</span><span>Result</span><span>Type</span><span>Listed</span><span>State</span><span>Year</span>
+    </div>
+    <ul id="list"></ul>
+    <button id="moreBtn" hidden>Show more</button>
+  </section>
+
+  <p class="disclaimer">This checks the format only. A valid number is not proof that the company or LLP exists.
+  Confirm important details on the MCA website. Checking happens in your browser; nothing is uploaded.</p>
+</main>
+<script src="cin.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
