@@ -54,3 +54,4 @@ dl div { padding:8px 10px; border-radius:8px; } dt { font-size:.75rem; color:var
   .why, .note { grid-column:1 / -1; }
   .actions button { flex:1 1 auto; }
 }
+textarea::placeholder { text-transform:none; }
